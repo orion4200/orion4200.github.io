@@ -3,8 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aaryan</title>
-<meta name="claude:search" content="A personal portfolio website for a computer engineering graduate student focused on CPU and GPU architecture, performance modeling and RTL design. Dark navy circuit-board styling with printed traces and a drawn chip floorplan in the hero, project cards linking to GitHub, an experience timeline, skills and coursework. Dark navy page with blue accents, like a developer portfolio or personal homepage.">
+<title>Aaryan · Computer Architecture</title>
+<meta name="claude:search" content="A personal portfolio website for a computer engineering graduate student focused on CPU and GPU architecture, performance modeling and RTL design. Dark navy circuit-board styling with printed traces and a drawn chip floorplan in the hero, project cards, an experience timeline, skills and coursework. Dark navy page with blue accents, like a developer portfolio or personal homepage.">
+<meta name="description" content="Aaryan, MS Computer Engineering student at NC State University working on CPU/GPU architecture, performance modeling and RTL design. Projects, experience, skills and resumes.">
+<meta name="theme-color" content="#141b2b">
+<link rel="canonical" href="https://orion4200.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://orion4200.github.io/">
+<meta property="og:title" content="Aaryan · Computer Architecture">
+<meta property="og:description" content="MS Computer Engineering at NC State. CPU/GPU architecture, performance modeling and RTL design: simulators, an RTL accelerator, experience and resumes.">
+<meta property="og:image" content="https://orion4200.github.io/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aaryan · Computer Architecture, over a drawing of a processor die">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg stroke='%233f8cff' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M11 2v4M16 2v4M21 2v4M11 26v4M16 26v4M21 26v4M2 11h4M2 16h4M2 21h4M26 11h4M26 16h4M26 21h4'/%3E%3C/g%3E%3Crect x='6' y='6' width='20' height='20' rx='3' fill='%233f8cff'/%3E%3Crect x='11' y='11' width='10' height='10' rx='1.5' fill='none' stroke='%230e1422' stroke-width='2.2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -210,9 +223,7 @@ const projects=[
   {t:'Branch predictor simulator',m:'C++ · Computer architecture',d:'A simulator for CPU branch prediction that compares three schemes: bimodal, gshare and a hybrid of the two.',b:['Reports misprediction rates across predictor configurations'],tags:['C++','Branch prediction'],r:1},
   {t:'L1/L2 cache simulator',m:'C++ · Computer architecture',d:'A memory hierarchy simulator with L1 and L2 caches and an L1 prefetch buffer.',b:['Configurable cache size, associativity, block size and prefetch buffer depth and length'],tags:['C++','Caches','Prefetching'],r:1},
   {t:'MESIF cache coherence simulator',m:'C++ · Parallel architectures',d:'A simulator of the MESIF coherence protocol, compared against the bus-based snoopy protocols Illinois MESI and MOESI.',b:['Compares coherence behaviour across the three protocols'],tags:['C++','Cache coherence','Multiprocessors'],l:gh+'MESIF-Cache-Coherence-Simulator'},
-  {t:'Pipelined CNN accelerator',m:'SystemVerilog · ECE 564, NC State',d:'An RTL design of a pipelined CNN accelerator for 32×32 images that reads the image from SDRAM, runs convolution with zero padding, clipping and average pooling, and writes the result back.',b:['Datapath and controller designed before RTL','Meets the course cycle-count limit'],tags:['SystemVerilog','RTL design','Accelerators'],r:1,w:1},
-  {t:'Relocatable ELF binaries',m:'Infineon R&D internship',d:'A proof of concept for building relocatable binaries in ELF format across multiple compilers, by modifying Mako templates and linker scripts.',b:['Enabled indirect dynamic invocation for memory modules','Now shipped to Infineon customers as a feature'],tags:['C','Linker scripts','Toolchains']},
-  {t:'Flash EEPROM emulation verification',m:'Infineon Technologies',d:'Verification and validation of NVM and Flash EEPROM Emulation on 3rd-gen AURIX TC4xx microcontrollers, covering eFlash and RRAM memory.',b:['Low-level driver testing on silicon with root-cause debug','ISO 26262 and ASPICE compliant flow'],tags:['Embedded C','Verification','AUTOSAR MCAL']}
+  {t:'Pipelined CNN accelerator',m:'SystemVerilog · ECE 564, NC State',d:'An RTL design of a pipelined CNN accelerator for 32×32 images that reads the image from SDRAM, runs convolution with zero padding, clipping and average pooling, and writes the result back.',b:['Datapath and controller designed before RTL','Meets the course cycle-count limit'],tags:['SystemVerilog','RTL design','Accelerators'],r:1,w:1}
 ];
 document.getElementById('pcards').innerHTML=projects.map(p=>`<article class="card${p.w?' wide':''}"><div><span class="meta">${esc(p.m)}</span><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><ul>${p.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="tags">${p.tags.map(x=>`<span>${esc(x)}</span>`).join('')}</div>${p.l?`<a class="gh" href="${p.l}">View on GitHub →</a>`:p.r?`<a class="gh" href="mailto:aaryan.work123@gmail.com?subject=${encodeURIComponent('Code request: '+p.t)}">Code available on request →</a>`:'<span class="gh na">Internal work, no public code</span>'}</div></article>`).join('');
 
