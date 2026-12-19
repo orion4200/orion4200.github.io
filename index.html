@@ -52,14 +52,17 @@ nav a.rnav{color:var(--acc);border:1.5px solid var(--acc);border-radius:5px;padd
 <style>
 .hero{min-height:calc(100vh - 70px);display:flex;align-items:center;overflow:hidden}
 .hgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,64px);align-items:center;position:relative}
+.dwrap{position:relative;justify-self:end;width:100%;max-width:380px;padding:0 28px 36px 0}
+.me{position:absolute;right:0;bottom:0;width:46%;aspect-ratio:1;height:auto;object-fit:cover;border-radius:10px;border:4px solid var(--acc);background:var(--bg2);box-shadow:0 20px 40px -18px rgba(0,20,60,.7)}
 .die{width:100%;max-width:380px;justify-self:end;border-radius:8px;background:var(--term);box-shadow:0 30px 60px -30px rgba(0,30,80,.6)}
 .die text{font:600 11px "Chakra Petch",sans-serif;fill:#cfe4ff}
 h1{font-size:clamp(52px,8vw,96px);line-height:1.02;margin:0 0 20px;color:var(--acc);letter-spacing:-.5px}
 .bio p{margin:0 0 18px;max-width:58ch;color:var(--ink)}
-@media(max-width:760px){.hgrid{grid-template-columns:1fr}.die{justify-self:start;max-width:300px}.hero{min-height:0}}
+@media(max-width:760px){.hgrid{grid-template-columns:1fr}.dwrap{justify-self:start;max-width:320px}.hero{min-height:0}}
 </style>
 <section class="band hero" id="top">
   <div class="wrap hgrid">
+    <div class="dwrap">
     <svg class="die" viewBox="0 0 300 340" role="img" aria-label="Drawing of a processor die floorplan with two CPU cores, a GPU block, shared L2 cache, memory controller and interconnect">
       <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a5dbf"/><stop offset="1" stop-color="#173a7a"/></linearGradient>
       <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3f8cff"/><stop offset="1" stop-color="#2463cc"/></linearGradient></defs>
@@ -84,6 +87,8 @@ h1{font-size:clamp(52px,8vw,96px);line-height:1.02;margin:0 0 20px;color:var(--a
       <rect x="194" y="204" width="72" height="46" rx="6" fill="#0e1422" opacity=".5"/><text x="202" y="231">CNN accel</text>
       <rect x="194" y="258" width="72" height="46" rx="6" fill="#0e1422" opacity=".5"/><text x="208" y="285">DRAM ctl</text>
     </svg>
+    <img class="me" src="photo.jpg" alt="Photo of Aaryan" width="400" height="400" onerror="this.remove()">
+    </div>
     <div class="bio">
       <h1>Hi, I'm Aaryan!</h1>
       <p>A <b>Computer Engineering</b> grad student at <b>NC State University</b>, working toward a career in <b>CPU/GPU architecture</b>, <b>performance modeling</b> and <b>RTL design</b>. Before grad school I spent two years at <b>Infineon Technologies</b> verifying flash memory and EEPROM emulation on automotive microcontrollers, and next summer I join <b>Arm</b> in Austin as a Technology &amp; IP Engineering intern.</p>
