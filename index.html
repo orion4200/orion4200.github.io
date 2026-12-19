@@ -36,11 +36,16 @@ header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88
 nav{display:flex;gap:clamp(12px,2.4vw,32px);flex-wrap:wrap}
 nav a{color:var(--ink);font-weight:700;text-decoration:none;font-size:17px;padding:10px 0}
 nav a:hover{color:var(--acc)}
+nav a.rnav{color:var(--acc);border:1.5px solid var(--acc);border-radius:5px;padding:8px 14px}
+.hcta{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.hcta a{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:5px;font-weight:600;text-decoration:none}
+.hcta .pri{background:var(--acc);color:#fff}.hcta .pri:hover{background:var(--acc2);color:#fff}
+.hcta .sec{border:1.5px solid var(--acc);color:var(--acc)}
 </style>
 <header>
   <div class="bar">
     <a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><g stroke="var(--acc)" stroke-width="2" stroke-linecap="round"><path d="M11 2v4M16 2v4M21 2v4M11 26v4M16 26v4M21 26v4M2 11h4M2 16h4M2 21h4M26 11h4M26 16h4M26 21h4"/></g><rect x="6" y="6" width="20" height="20" rx="3" fill="var(--acc)"/><rect x="11" y="11" width="10" height="10" rx="1.5" fill="none" stroke="var(--bg)" stroke-width="2"/></svg>Aaryan</a>
-    <nav aria-label="Sections"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#coursework">Coursework</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Sections"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#coursework">Coursework</a><a href="#contact">Contact</a><a href="https://drive.google.com/drive/folders/18hayjNHn471BvHMxJIaStOq_OFkP7hyA" class="rnav">Resume</a></nav>
   </div>
 </header>
 
@@ -84,6 +89,7 @@ h1{font-size:clamp(52px,8vw,96px);line-height:1.02;margin:0 0 20px;color:var(--a
       <p>A <b>Computer Engineering</b> grad student at <b>NC State University</b>, working toward a career in <b>CPU/GPU architecture</b>, <b>performance modeling</b> and <b>RTL design</b>. Before grad school I spent two years at <b>Infineon Technologies</b> verifying flash memory and EEPROM emulation on automotive microcontrollers, and next summer I join <b>Arm</b> in Austin as a Technology &amp; IP Engineering intern.</p>
       <p>I like building things that model how hardware really behaves, from <b>branch predictor</b>, <b>cache</b> and <b>out-of-order core</b> simulators in C++ to a <b>pipelined CNN accelerator</b> in SystemVerilog. Off the keyboard: outdoor sports and a good work of fiction.</p>
       <p>Here you can find my <a href="#projects">projects</a> (code on <a href="https://github.com/orion4200">GitHub</a>), my <a href="#experience">experience</a>, the <a href="#skills">tools</a> I work with and the <a href="#coursework">courses</a> behind them.</p>
+      <div class="hcta"><a class="pri" href="https://drive.google.com/drive/folders/18hayjNHn471BvHMxJIaStOq_OFkP7hyA">Resumes: architecture, design, verification</a><a class="sec" href="https://github.com/orion4200">GitHub</a></div>
     </div>
   </div>
 </section>
@@ -182,6 +188,7 @@ footer{border-top:1px solid var(--line);padding:18px max(5vw,16px);display:flex;
     </div>
     <div class="links">
       <a href="mailto:aaryan.work123@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zm2 2v.5l7 4.5 7-4.5V7zm0 2.9V17h14V9.9l-7 4.5z"/></svg>Email</a>
+      <a class="alt" href="https://drive.google.com/drive/folders/18hayjNHn471BvHMxJIaStOq_OFkP7hyA"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v15H6zm8 1.5V8h4.5zM9 12h8v1.5H9zm0 3h8v1.5H9zm0 3h5v1.5H9z"/></svg>Resumes</a>
       <a class="alt" href="https://github.com/orion4200"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 015 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0012 2z"/></svg>GitHub</a>
       <a class="alt" href="https://www.linkedin.com/in/aaryan4200"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3a2 2 0 110 4 2 2 0 010-4zM3 8h3v13H3zm6 0h3v1.8c.5-1 1.8-2 3.7-2 3.3 0 4.3 2 4.3 5.3V21h-3v-7c0-1.8-.4-3-2.2-3S12 12.3 12 14v7H9z"/></svg>LinkedIn</a>
     </div>
