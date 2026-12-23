@@ -238,9 +238,9 @@ const exp=[
 document.getElementById('tl').innerHTML=exp.map(e=>`<li${e.n?' class="next"':''}><div class="when">${esc(e.w)}</div><h3>${esc(e.r)}</h3><div class="org">${esc(e.o)}</div>${e.b.length?`<ul>${e.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${e.l?`<a class="gh" href="${e.l}">View project on GitHub →</a>`:''}</li>`).join('');
 
 const skills=[
-  ['Hardware design & verification',['SystemVerilog','Verilog','UVM','Xilinx Vivado','Cadence Virtuoso']],
+  ['Hardware design & verification',['SystemVerilog','Verilog','UVM','Synopsys Design Compiler','Xilinx Vivado','Cadence Virtuoso']],
   ['Languages',['C++','C','Embedded C','Python']],
-  ['Architecture',['Out-of-order pipelines','Cache hierarchies','Parallel architectures','Performance modeling']],
+  ['Architecture',['Out-of-order pipelines','Memory hierarchy','Parallel architecture','Performance modeling', 'Cache Coherence','Virtual Memory']],
   ['Embedded & safety',['AUTOSAR MCAL','ISO 26262','ASPICE','EB Tresos','PLS UDE debugger']],
   ['Workflow',['Git','Bitbucket','Jira','Jama','Reqtify']]
 ];
