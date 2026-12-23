@@ -246,9 +246,9 @@ const skills=[
 ];
 document.getElementById('sk').innerHTML=skills.map(([h,l])=>`<div><h3>${esc(h)}</h3><div class="chips">${l.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
 
-const courses=[['ECE 563','Microprocessor Architecture','A+'],['ECE 564','ASIC and FPGA Design','A+'],['CSC/ECE 506','Architecture of Parallel Computers','A']];
+const courses=[['ECE 563','Microprocessor Architecture','A+'],['ECE 564','ASIC and FPGA Design','A'],['CSC/ECE 506','Architecture of Parallel Computers','A']];
 document.getElementById('cw').innerHTML=courses.map(([c,n,g])=>`<div><span><strong>${esc(n)}</strong><small>${esc(c)}</small></span><em>${esc(g)}</em></div>`).join('');
-document.getElementById('found').innerHTML=['Computer Architecture','VLSI Design','Low Power VLSI Design','Digital Signal Processing','Digital Electronics','Microprocessors & Microcontrollers','Analog IC','Analog Electronics','Electronic Devices','Control Systems'].map(x=>`<span>${esc(x)}</span>`).join('');
+document.getElementById('found').innerHTML=['Computer Architecture','VLSI Design','Low Power VLSI Design','Digital Signal Processing','Digital Electronics','Microprocessors & Microcontrollers','Analog IC','Analog Electronics','Electronic Devices','Control Systems', 'Electromagnetic Theory & Wave Propagation'].map(x=>`<span>${esc(x)}</span>`).join('');
 document.getElementById('certs').innerHTML=[['NextGen Computer Architecture','Indian Institute of Technology Hyderabad'],['Applied Machine Learning','E&ICT Academy'],['The Python Mega Course','Udemy'],['Arduino Step by Step','Udemy']].map(([n,s])=>`<span>${esc(n)} <small class="src">· ${esc(s)}</small></span>`).join('');
 
 }
